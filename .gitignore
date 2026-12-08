@@ -1,0 +1,6 @@
+node_modules/
+data/store.json
+.dart_tool/
+build/
+.DS_Store
+Thumbs.db
